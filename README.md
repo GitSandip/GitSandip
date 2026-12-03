@@ -5,7 +5,7 @@
 <p align="center">
   Software engineer with <b>2+ years</b> in production backend systems, now focused on <b>applied LLM engineering</b>.<br/>
   I build RAG pipelines with hybrid retrieval, MCP tool routing, and multi-step agent workflows in <b>Python / FastAPI</b>,<br/>
-  on a <b>Java / Spring Boot</b> foundation built on NPCI's national payments infrastructure, where correctness, auditability and uptime are not optional.
+  on a <b>Java / Spring Boot</b> foundation from production FinTech work with <b>NPCI</b>, where correctness, auditability and uptime are not optional.
 </p>
 
 ---
@@ -24,9 +24,9 @@
 - End-to-end RAG on ChromaDB with semantic chunking: **+30% context relevance**, fewer unsupported outputs
 - Multi-step LLM workflows in **LangChain / LangGraph** with prompt and context engineering to control token spend
 
-**🏦 NPCI GSTOne Portal: Production B2B FinTech Platform**
-- Own core **Java / Spring Boot microservices** for settlement, GST/TDS, invoicing, dispute and reimbursement workflows
-- **Kafka**-driven event processing, Redis caching for hot lookups, and MariaDB transaction logic with audit trails for reconciliation
+**🏦 FinTech Backend Engineering** *(working with NPCI)*
+- Building and maintaining production **Java / Spring Boot microservices** for a payments-ecosystem platform, where correctness, auditability and uptime are critical
+- Event-driven processing with **Kafka**, Redis caching, and transactional database design with audit trails
 
 ---
 
@@ -82,7 +82,7 @@
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
 </p>
 
-**Domain:** FinTech · Payment Systems · UPI · GST/TDS Processing · Payment Security (RSA, XSD validation)
+**Domain:** FinTech · Payment Systems · UPI · Payment Security (RSA, XSD validation)
 
 ---
 
